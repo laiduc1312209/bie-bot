@@ -1,0 +1,25 @@
+{
+  "name": "bie-bot",
+  "version": "0.0.1",
+  "description": "pld",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laiduc1312209/bie-bot.git"
+  },
+  "keywords": [
+    "bie"
+  ],
+  "author": "LaiDuc",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/laiduc1312209/bie-bot/issues"
+  },
+  "homepage": "https://github.com/laiduc1312209/bie-bot#readme",
+  "dependencies": {
+    "discord.js": "^14.22.1"
+  }
+}
